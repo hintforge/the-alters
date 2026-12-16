@@ -13,7 +13,7 @@ _source: p1 research 2026-12-09 [101][102] · capture: web_fetch · confidence: 
 
 ## Remapping
 
-Prima says controls cannot be remapped; Magic Game World and Ludo say they can, in the options. PCGamingWiki's remapping field was an icon that the research could not read as text.
+Prima says controls cannot be remapped; Magic Game World and Ludo say they can, in the options. PCGamingWiki's remapping field was an icon, not text, so it is unconfirmed.
 _source: p1 research 2026-12-09 [101][102][103][52] · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]
 
 ## Controller (Xbox and PlayStation)

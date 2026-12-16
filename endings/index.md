@@ -54,7 +54,7 @@ _source: derived from `dependencies.md` · capture: derived · confidence: low �
 
 _source: p1 research 2026-12-09 [67][1][2][3] · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · entity: lena,agatha,lucas,maxwell,jan_botanist · entity-status: friendly,friendly,friendly,friendly,party · achievement: The Corporate Way, All By Myself, The things we do for love, I deserved this more · achievement-hidden: yes, no, yes, yes · trigger_type: branch, branch, branch, branch_ [Confirmed: 3 sources, 1 language]
 
-## Tabula Rasa: Maxwell takes over, do nothing (T-1)
+## Ending variant T-1
 
 Maxwell revives Project Elah and keeps the Rapidium and the Alters; Jan gets a new identity at Maxwell's secret site and works for him; Lucas leaves and stops answering; Lena is never told about the Alters.
 _source: p1 research 2026-12-09 [1][2][67][80][79] · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · entity: maxwell,lucas,lena · entity-status: friendly,friendly,friendly · achievement: Maxwell's Path · achievement-hidden: yes · trigger_type: branch_ [Confirmed: 5 sources, 3 languages]
@@ -63,7 +63,6 @@ _source: p1 research 2026-12-09 [1][2][67][80][79] · capture: web_fetch · conf
 
 - Agatha "leave without Alters": accepting Agatha's offer means promotion, Lena stops talking, and the Alters' fate is unknown.
 - Maxwell "new life": accepting Maxwell's offer with Lena not told gives Jan his own ship, declared dead, with the Alters and Rapidium going to Maxwell.
-
 _source: p1 research 2026-12-09 [79] · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · entity: agatha,maxwell,lena · entity-status: friendly,friendly,friendly · achievement: Maxwell's Path · achievement-hidden: yes · trigger_type: branch_ [Single source -- verify · class:editorial-non-en]
 
 ## Epilogue
@@ -82,7 +81,6 @@ _source: p3 research 2026-12-15 [59][62][68][74] · capture: web_fetch · confid
 
 - **Create a Successor:** the Scientist creates a younger Alter to continue the work with JanBot (as the 320th iteration; the player does not play it); a closing monologue.
 - **Break the Cycle:** JanBot is deactivated forever, its stored findings lost; the Scientist ends his life as the 319th iteration, resting in the Oasis.
-
 _source: p3 research 2026-12-15 [59][62][68] · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: lore · spoiler: dlc:last-variable · entity: jan_scientist · entity-status: party_ [Confirmed: 2 sources, 1 language]
 > see npcs/jan_scientist.md for full summary
 
@@ -96,7 +94,6 @@ _source: p3 research 2026-12-15 [63][24] · capture: web_fetch · confidence: lo
 
 - Sentence length after gas without Lucas: VGTimes says 10 to 15 years; the wiki says 12 to 18 months with the RAT.
 - Whether Rapidium reaches the corporation on every Implants ending: Gamepressure says yes; Sportskeeda says it is diverted if Lucas helps.
-
 _source: p1 research 2026-12-09 [79][67][1][2] · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Contradicted across sources -- see notes]
 
 > **Cross-system dependency** -- see `dependencies.md` PON-009.

@@ -76,7 +76,7 @@ Act 2, Qubit Level 3 and the Doctor created first. 20 Rapidium. Comforts Alters 
 _source: p1 research 2026-12-09 [3][42] · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: jan_shrink · entity-status: party_ [Confirmed: 2 sources, 1 language]
 > see npcs/jan_shrink.md for full summary
 
-### Tabula Rasa (the blank Alter)
+### A hidden Alter from the Act 2 treatment
 Created only for the Act 2 choice, after the "QC Hacking" research. 20 Rapidium. Cannot work. Details of the fork are in `paths/act2_fork.md`.
 _source: p1 research 2026-12-09 [4][43][3] · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · entity: tabula_rasa · entity-status: party · entity-hidden: yes_ [Confirmed: 2 sources, 1 language]
 > see npcs/tabula_rasa.md for full summary

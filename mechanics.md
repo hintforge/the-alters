@@ -100,7 +100,7 @@ _source: derived from `dependencies.md` · capture: derived · confidence: low �
 _source: derived from `dependencies.md` · capture: derived · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_
 
 ## Creating Alters, needs, moods and rebellions
-See `items/abilities.md`. Rebellion events and the exodus are in `paths/index.md` and `paths/alter_storylines.md`.
+See `items/abilities.md`. Rebellion events are in `paths/index.md` and `paths/alter_storylines.md`.
 
 ## Lessons and personal items
 Each Alter's lesson and its achievement: `paths/alter_storylines.md`. Items and gifts: `items/support_items.md`. Lessons Learned is a menu screen and persists across playthroughs.

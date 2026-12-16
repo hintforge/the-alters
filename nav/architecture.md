@@ -20,7 +20,7 @@ game-version-as-of: 2026-12-09
 vector-extensions: npcs, endings, paths, optional_zones
 ```
 
-Version note (P1, 2026-12-09): the player answered "latest" at setup. The P1 research read the Steam news feed on 2026-12-09: the newest dated patch is Hotfix 2.2.1 (2026-09-10), after Patch 2.2.0 (2026-08-18), Patch 2.1.0 (2026-07-30), Hotfix 2.0.2 (2026-07-23), Hotfix 2.0.1.182 (2026-07-17) and the Last Variable launch (2026-07-13). The press name "2.0.1" is the first post-expansion build, not the newest. The exact Steam build id (depot or buildid) could not be read without SteamDB, which blocks automated fetches. A legacy Steam beta branch `last_variable_2.0.1` exists for rollback with save compatibility.
+Version note (2026-12-09): game version: latest (2.2.x). The Steam news feed on 2026-12-09 shows the newest dated patch is Hotfix 2.2.1 (2026-09-10), after Patch 2.2.0 (2026-08-18), Patch 2.1.0 (2026-07-30), Hotfix 2.0.2 (2026-07-23), Hotfix 2.0.1.182 (2026-07-17) and the Last Variable launch (2026-07-13). The press name "2.0.1" is the first post-expansion build, not the newest. The exact Steam build id (depot or buildid) could not be confirmed. A legacy Steam beta branch `last_variable_2.0.1` exists for rollback with save compatibility.
 
 Paid expansion (P3, 2026-12-15): "The Alters: Last Variable" (Steam app 3237520, released 2026-07-13) is covered by this corpus. Every patch from 2.0.1 to 2.2.1 was re-read on the Steam news feed; Hotfix 2.2.1 (2026-09-10) is still the newest. The expansion has no acts: it plays in cycles (`../mechanics.md`).
 _source: p3 research 2026-12-15 [1][2][3][4][5][6] · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:official-pr]
@@ -45,7 +45,7 @@ _source: p1 research 2026-12-09 [7][13][31][29] · capture: web_fetch · confide
 **Source-language set:** Polish (developer country) plus Russian, German, Spanish. The game's supported languages include English, Simplified Chinese, French, German, Japanese, Korean, Polish, Brazilian Portuguese, Russian, Spanish, Turkish and Ukrainian.
 _source: p1 research 2026-12-09 [52] · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
 
-No public zone graph exists (the wiki has no map page; the guides4gamers and GamePressure maps list markers per act, not edges). The graph below is built from the sources cited per zone file. Zone ids are the researchers' own labels (the game's own name where a source gave one); the base game gives few named sub-areas and no coordinates: `[unlock-chain incomplete -- container/tier unknown]`. P2 added `z_a1_south`, `z_a2_west`, `z_a2_north`, `z_a2_south` and `z_interlude`; `ending` is the last node, reached from `z_base`.
+No public zone graph exists (the wiki has no map page; the guides4gamers and GamePressure maps list markers per act, not edges). The graph below is built from the sources cited per zone file. Zone ids are this guide's own labels (the game's own name where a source gave one); the base game gives few named sub-areas and no coordinates: `[unlock-chain incomplete -- container/tier unknown]`. `ending` is the last node, reached from `z_base`.
 _source: p2 research 2026-12-09 [46][25][72] · capture: derived · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_
 
 **Nodes:**
@@ -161,7 +161,7 @@ _source: p3 research 2026-12-15 [46] · capture: web_fetch · confidence: low ·
 | From | To | Type | Direction | Condition | Point of no return | Notes |
 |---|---|---|---|---|---|---|
 | z_lv_base | z_lv_surface_base | hub-spoke | two-way | the airlock; outside only in the Cold Phase | none | structures are dismantled before cryosleep |
-| z_lv_surface_base | z_lv_rocky_valley | hub-spoke | two-way | open from the start (first Metals deposit, outposts) | none | Rocky Valley is also where the first Terraformer goes; the research result typed this edge story-gate, which contradicts its own condition |
+| z_lv_surface_base | z_lv_rocky_valley | hub-spoke | two-way | open from the start (first Metals deposit, outposts) | none | Rocky Valley is also where the first Terraformer goes; typed story-gate in one source, which contradicts its own condition |
 | z_lv_surface_base | z_lv_oasis | conditional | two-way | climb a wall (6 Suit Battery energy) after finding the path past the Rapidium deposit; first done in task Where It All Started | none | getting down needs energy too |
 | (any) | (any) | fast-travel | two-way | Mining Outposts give fast travel (to the Metal Outpost, to the base) | none | |
 
@@ -205,7 +205,7 @@ _source: p1 research 2026-12-09 [7][33][88] · capture: web_fetch · confidence:
 | Act 2 | z_a2_canyon, z_a2_west, z_a2_north, z_a2_south, z_base | The Great Anomaly (canyon, energy walls, gravity sensor), Neutralizer Towers, and the Journey that ends the act | progression |
 | Act 2 (story beats) | z_a2_canyon, z_base | The Value of Life, Something You Should Know, A Thread of Hope, The Clock Is Ticking, Alter Rebellion, and the end-of-act exodus | story |
 | Interlude | z_interlude | a scripted walk between Journey 3 and Act 3 | progression |
-| Act 3 | z_a3_base, z_a3_tree, z_a3_rebel, z_oasis, z_base | Cleaning Up the Mess, The Womb, Notice the Light, The Way Back (transmitter and beacon), Sky's the Limit (Materializer, Fragmenting Device, Interal Tree climb) and Final Preparations | late-game |
+| Act 3 | z_a3_base, z_a3_tree, z_a3_rebel, z_base | Cleaning Up the Mess, The Womb, Notice the Light, The Way Back (transmitter and beacon), Sky's the Limit (Materializer, Fragmenting Device, Interal Tree climb) and Final Preparations | late-game |
 | Act 3 (story beats) | z_oasis, z_base | Last Goodbyes and Jan Dolski's Return - Final Decisions | story |
 
 _source: p1 research 2026-12-09 [3][13][15][25][33][54][73][88]; p2 research 2026-12-09 [35][37][38] · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Confirmed: 2 sources, 2 languages]
@@ -404,7 +404,7 @@ _source: p2 research 2026-12-09 [32][5] · capture: web_fetch · confidence: med
 
 ## Locks and Keys
 
-Every row has a key and a reference, or `key: unknown`. "Visible" means visible before the key is held. Notes carry the row's reference numbers (P2 result).
+Every row has a key and a reference, or `key: unknown`. "Visible" means visible before the key is held. Notes carry the row's reference numbers.
 _source: derived from the table below · capture: derived · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_
 
 | ID | Lock (zone: description) | Key required | Key source | Visible before key | Notes | tier |

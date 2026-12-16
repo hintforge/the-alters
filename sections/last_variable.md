@@ -19,7 +19,7 @@ _source: p3 research 2026-12-15 [68] · capture: web_fetch · confidence: medium
 
 ## The premise
 
-The premise follows the base-game ending in which Jan Scientist stays on the planet. The path is the optional Act 3 task "The Meaning of Life": it needs all of the Scientist's previous optional tasks done, and in Final Preparations he asks to stay; the player may refuse. The wiki calls staying "canonical" because the expansion continues it, and adds a safe-shelter remark that applies if all the rebels rejoined the crew. The developers published a how-to image for this ending inside the launch post (its text is not readable here). The forum answer also says the expansion branches off one specific plotline that can, but need not, trigger in Act 3.
+The premise follows the base-game ending in which Jan Scientist stays on the planet. The path is the optional Act 3 task "The Meaning of Life": it needs all of the Scientist's previous optional tasks done, and in Final Preparations he asks to stay; the player may refuse. The wiki calls staying "canonical" because the expansion continues it, and adds a safe-shelter remark that applies if all the rebels rejoined the crew. The developers published a how-to image for this ending inside the launch post (an image-only source). The forum answer also says the expansion branches off one specific plotline that can, but need not, trigger in Act 3.
 _source: p3 research 2026-12-15 [54][9][1][71] · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · entity: jan_scientist · entity-status: party_ [Confirmed: 2 sources, 1 language]
 > see npcs/jan_scientist.md for full summary
 
@@ -106,7 +106,7 @@ _source: p3 research 2026-12-15 [1][5][6] · capture: web_fetch · confidence: m
 | Patch | Date | What changed |
 |---|---|---|
 | Patch 2.1.0 | 2026-07-30 | fixes (below), a frame cap, Rapidium Ark achievement fixes, Extractor placement, the third Field Lab |
-| Patch 2.2.0 | 2026-08-18 | crashes; Photo Mode screenshots; a Journey with a rebellion could hang the next Act; Alters of the expansion not awakened from the Womb in some cases; reserved resources after Journey; Neutralizer Tower workplaces; Steam Deck default upscaler; the Miner's arm |
+| Patch 2.2.0 | 2026-08-18 | crashes; Photo Mode screenshots; a Journey with a rebellion could hang the next Act; Alters of the expansion not awakened from the Womb in some cases; reserved resources after Journey; Neutralizer Tower workplaces; Steam Deck default upscaler; a base-game Alter's injury |
 | Hotfix 2.2.1 | 2026-09-10 | the sunrise game over |
 
 _source: p3 research 2026-12-15 [2][3][4] · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: dlc:last-variable_ [Single source -- verify · class:official-pr]

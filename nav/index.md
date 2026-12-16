@@ -21,7 +21,7 @@ For the cross-zone structural backbone -- zone graph, edges, support topology, l
 | [`z_a2_west.md`](z_a2_west.md) | branch of the Act 2 canyon | no | research-integrated | progression |
 | [`z_a2_north.md`](z_a2_north.md) | branch of the Act 2 canyon | no | research-integrated | progression |
 | [`z_a2_south.md`](z_a2_south.md) | branch of the Act 2 canyon | no | research-integrated | progression |
-| [`z_interlude.md`](z_interlude.md) | scripted zone between Act 2 and Act 3 | yes | research-integrated | story |
+| [`z_interlude.md`](z_interlude.md) | scripted zone between Act 2 and Act 3 | yes | research-integrated | progression |
 | [`z_a3_base.md`](z_a3_base.md) | main-story zone (Act 3 map) | yes (with optional branches) | research-integrated | late-game |
 | [`z_a3_rebel.md`](z_a3_rebel.md) | optional zone (Act 3) | no | research-integrated | late-game |
 | [`z_a3_tree.md`](z_a3_tree.md) | main-story zone (Act 3) | yes | research-integrated | late-game |
@@ -97,7 +97,3 @@ When the player arrives at a zone and asks for help, **before any puzzle solutio
 ## Scaffold-file fallback
 
 When the player asks about a zone whose nav file is still a scaffold (no gates yet), **web-search before asking a clarifying question**. Nav-class questions default search-first.
-
-## Localization toolkit (landmark / hybrid games only)
-
-For games where the persona must figure out player position from in-game landmarks (rather than a map system), keep a short reference at [`localization.md`](localization.md): which landmarks resolve to which zones, what to ask the player when CHECKPOINT's `player_position` confidence is below `high`. Skip for `map-system` and `none`-class games.

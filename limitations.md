@@ -27,14 +27,14 @@ Sources I found that look useful but couldn't fully fetch -- paywalls, Cloudflar
 
 ## Companion tools
 
-Found by one combined search on 2026-12-09 (`The Alters interactive map collectible tracker`); none was supplied by the owner. The list is not exhaustive. Access results below are from the first research phase (P1, 2026-12-09); none of these tools gives per-marker coordinates in text, so no collectible location below is confirmed at coordinate level (`[location inventory incomplete]`).
+Found by one combined search on 2026-12-09 (`The Alters interactive map collectible tracker`). No player screenshots were used. The list is not exhaustive. Access results below are from 2026-12-09; none of these tools gives per-marker coordinates in text, so no collectible location below is confirmed at coordinate level (`[location inventory incomplete]`).
 
 - **guides4gamers interactive map** -- https://guides4gamers.com/the-alters/maps/ -- page text readable; the map itself is client-rendered (javascript-dependent). Text gives marker counts: Damaged Chips 3, collectible containers 12, Movies 9, Interal veins 10, Planetary Samples 10, Rapidium 12, Metals 25, Enriched Metals 4, Organics 14, Minerals 11, 302 markers in all. Use: open in a browser for a location view.
 - **guides4gamers collectibles list** -- https://guides4gamers.com/the-alters/pois/collectibles/ -- readable; 18 personal items by Alter in 12 containers (Prologue 2, Act 1 3, Act 2 4, Act 3 3); map links need javascript. Wider-spoiler warning: lists by act.
 - **GamePressure interactive map** -- https://www.gamepressure.com/the-alters/interactive-map/z5119df -- text intro only (javascript map; sign-in needed to save points). Categories listed: anomaly, base, climbing wall, collectible, energy wall, enriched metals, movie, metals, minerals, organics, planetary samples, point of interest, quest, radiation, rapidium, rock blockade, task.
 - **VGTimes interactive map guide** -- https://vgtimes.ru/guides/128348-interaktivnaya-karta-the-alters-klyuchevye-mesta-i-lokacii-v-igre.html -- readable Russian text: how to use the map and the icon legend; the map is embedded.
-- **PPE.pl per-act collectible pages (Polish)** -- Act 1, 2 and 3 pages at https://www.ppe.pl/poradniki/370910/ (chips, personal items, movies in text, no coordinates). Found by the P1 researcher.
-- **IntoIndieGames gifts and damaged-chip guides** -- https://intoindiegames.com/walkthroughs/tips-tricks/the-alters-all-gifts-location-guide/ -- owner per item per act; locations are images. Found by the P1 researcher.
+- **PPE.pl per-act collectible pages (Polish)** -- Act 1, 2 and 3 pages at https://www.ppe.pl/poradniki/370910/ (chips, personal items, movies in text, no coordinates).
+- **IntoIndieGames gifts and damaged-chip guides** -- https://intoindiegames.com/walkthroughs/tips-tricks/the-alters-all-gifts-location-guide/ -- owner per item per act; locations are images.
 _source: p1 research 2026-12-09 [65][81][82][83][91][100] · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:editorial-en]
 
 P2 re-check (2026-12-09), for new coverage only: the guides4gamers map page gained a readable sub-page, https://guides4gamers.com/the-alters/maps/alien-planet/ (marker totals by type and a named list per act, no coordinates; the map itself stays client-rendered), and the collectibles list gained https://guides4gamers.com/the-alters/pois/energy-walls/ (Energy Walls, relative locations). The GamePressure and VGTimes map pages were not re-fetched; their P1 copies were re-read. VGTimes (Russian) says the map then covered only the Prologue and "Path I" (Act 1), with a legend of 14 icon types, and opens gradually from the airlock terminal or on leaving the base. GamePressure requires sign-in (Google, Facebook, Steam, Discord, Twitch, Reddit) to save points. No sign-in was attempted and no map client was driven. Still no per-marker coordinates in text, so every collectible location stays `[location inventory incomplete]`.
@@ -52,7 +52,7 @@ _source: p2 research 2026-12-09 [46][47][72][25] · capture: web_fetch · confid
 ### VGTimes -- achievements list (partial reading)
 - Source: https://vgtimes.ru/games/the-alters/achievements-and-trophies/
 - Block type: javascript-dependent (secret entries are hidden behind a "show secrets" toggle that was not clicked)
-- What I could glean: the names of the 9 secret entries came from a summarizing fetch of the page text, not from the toggle; they are marked `verify` in the Stage 0 achievement stub list (a working file, not part of the guide).
+- What I could glean: the names of the 9 secret entries came from a summarizing fetch of the page text, not from the toggle; they are marked `verify` in the Stage 0 achievement stub list.
 - Best alternative I did get to: the platform's own Steam page (not fetched) should settle these in a real browser.
 
 ### P1 blocked or unread sources (2026-12-09)
@@ -63,8 +63,8 @@ Each is a source the P1 research run could not read; open in a normal browser, o
 - **MP1st 2.0.1 patch notes** -- https://mp1st.com/title-updates-and-patches/the-alters-last-variable-update-version-2-0-1-new-content-patch-1-000-015 -- HTTP 403.
 - **TrueAchievements** -- https://www.trueachievements.com/a550474/the-ultimate-builder-achievement -- HTTP 403.
 - **Epic achievements** -- https://store.epicgames.com/achievements/the-alters-5df5b6 -- HTTP 403.
-- **Reddit r/TheAlters (all threads)** -- https://www.reddit.com/r/TheAlters/ -- reader unavailable, old.reddit login wall, .json 403, archive.ph unreachable (all four rungs tried once, 2026-12-09). `[Reddit source unreachable -- canonical URL: reddit.com/r/TheAlters]`. Community consensus on builds and endings is therefore missing.
-- **gry-online.pl endings page** -- https://www.gry-online.pl/poradniki/the-alters/ -- block type: access-not-checked beyond the index (Polish "Wszystkie zakończenia" page exists; not fetched, context limits).
+- **Reddit r/TheAlters (all threads)** -- https://www.reddit.com/r/TheAlters/ -- could not be read (login wall, access refused, no archive copy; tried 2026-12-09). `[Reddit source unreachable -- canonical URL: reddit.com/r/TheAlters]`. Community consensus on builds and endings is therefore missing.
+- **gry-online.pl endings page** -- https://www.gry-online.pl/poradniki/the-alters/ -- only the index was checked (a Polish "Wszystkie zakończenia" page exists; not read).
 - **rutab.net endings (Russian)** -- https://rutab.net/b/games/2025/06/27/kak-poluchit-vse-koncovki-v-the-alters-podrobnyy-gayd.html -- block type: javascript-dependent (about 760 bytes, empty shell).
 - **Gamepressure sub-pages** (anomalies, scanner, sun, minerals, samples, holo chip, fast travel, campaign) -- HTTP 429 rate limit in P1; read in P2 (resolved).
 - **Steam Community guides** -- https://steamcommunity.com/app/1601570/guides/ -- none surfaced by two searches; not fetched.
@@ -72,16 +72,16 @@ Each is a source the P1 research run could not read; open in a normal browser, o
 
 ### P2 blocked or unread sources (2026-12-09)
 Each is a source the P2 research run could not read or chose not to read; open in a normal browser, or save the page and read it by hand. Access checks were made on 2026-12-09. A page's address can name a later area or boss.
-- **Gamers Heroes rebel-base route guide** -- https://www.gamersheroes.com/game-guides/where-to-find-the-rebel-base-in-the-alters/ -- listed as blocked by P1 and the P2 brief; not retried. Use: compare its route wording with the disagreeing direction claims in `nav/z_a3_rebel.md`.
+- **Gamers Heroes rebel-base route guide** -- https://www.gamersheroes.com/game-guides/where-to-find-the-rebel-base-in-the-alters/ -- could not be read (blocked); not retried. Use: compare its route wording with the disagreeing direction claims in `nav/z_a3_rebel.md`.
   _source: p2 research 2026-12-09 (blocked-sources list) · capture: derived · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_
-- **The Filibuster Blog, Act One, Two and Three walkthroughs** -- https://thefilibusterblog.com/complete-guide-and-walkthrough-for-the-alters-act-one/ , .../complete-guide-and-walkthrough-for-the-alters-act-two/ , .../complete-guide-and-walkthrough-for-act-three-of-the-alters/ -- block: cloudflare (direct GET HTTP 403; the local anti-bot browser fetch also stopped at the challenge, verdict blocked). A search snippet gives one unverified Act 3 crafting cost; it is not written as a claim. Use: read in a browser; it would test the Act 3 rescue-package cost and day claims.
+- **The Filibuster Blog, Act One, Two and Three walkthroughs** -- https://thefilibusterblog.com/complete-guide-and-walkthrough-for-the-alters-act-one/ , .../complete-guide-and-walkthrough-for-the-alters-act-two/ , .../complete-guide-and-walkthrough-for-act-three-of-the-alters/ -- block: cloudflare (direct request refused with HTTP 403; a browser-style fetch also stopped at the challenge, so blocked). A search snippet gives one unverified Act 3 crafting cost; it is not written as a claim. Use: read in a browser; it would test the Act 3 rescue-package cost and day claims.
 - **Rutab.net Act 2 walkthrough (Russian)** -- https://rutab.net/b/games/2025/06/21/polnoe-prohozhdenie-the-alters-akt-2-stroitelstvo-bazy-lechenie-alterov-i-pobochnye-kvesty.html -- block: bot-check page ("bot activity from your IP subnet"); not worked around. Use: a browser read adds a Russian Act 2 source.
 - **LootLevelChill storm guide** -- https://lootlevelchill.com/guides/the-alters-how-to-deal-with-magnetic-storms/ -- block: TLS handshake error.
 - **TrueAchievements walkthrough** -- https://www.trueachievements.com/game/The-Alters/walkthrough -- block: HTTP 403 in P1; not retried (the P1 achievement page above is the same site).
 - **Epic Games store tips article** -- https://store.epicgames.com/news/the-alters-guide-essential-tips-for-base-building-resources-and-character-development -- block: Epic blocked in P1; not retried.
 - **Let's Play Index, ODEEN "Hard" series list** -- https://www.letsplayindex.com/video/ending-the-alters-hard-challenging-gameplay-walkthrough-VsFgXFB9Umo -- not fetched; not needed once the video list was read another way. Use: find other parts of the series.
-- **GRYOnline.pl endings page** -- https://www.gry-online.pl/poradniki/the-alters/wszystkie-zakonczenia/z51e555 -- not fetched (outside the P2 brief); P1 listed only the guide index. Use: read for ending-gate wording.
-- **Reddit r/TheAlters** -- the reader tool returned "unavailable / not_found" for four title searches and three web searches found no thread to open, so there is no canonical thread to cite. `[Reddit source unreachable -- canonical URL: none found; subreddit https://www.reddit.com/r/TheAlters/]`.
+- **GRYOnline.pl endings page** -- https://www.gry-online.pl/poradniki/the-alters/wszystkie-zakonczenia/z51e555 -- not read; only the guide index was listed. Use: read for ending-gate wording.
+- **Reddit r/TheAlters** -- searches found no thread to open, so there is no canonical thread to cite. `[Reddit source unreachable -- canonical URL: none found; subreddit https://www.reddit.com/r/TheAlters/]`.
 - **SteamDB, MP1st, PCGamesN, Epic achievements** -- same blocks as the P1 list above; not retried.
 
 ### Research gaps (after P2)
@@ -122,7 +122,7 @@ Each conflict is also written at the claim in the corpus with `[Contradicted acr
   _source: derived from the header of `achievements.md` · capture: derived · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_
 
 ### Unresolved conflicts between sources (P2, kept as conflicts, neither value picked)
-Each is also written at its claim in the corpus with `[Contradicted across sources -- see notes]`. The ten numbers are the P2 result's own log (C1 to C10).
+Each is also written at its claim in the corpus with `[Contradicted across sources -- see notes]`. There are ten (C1 to C10).
 - **C1 Night radiation clock.** A warning at 20:00 gives one minute to return (GamePressure); PPE: after 20:00 you cannot be outside, and by 19:00 after a storm; the wiki: deadly between 21:00 and 6:00 and the airlock locks. Handling: 20:00 is the safe rule. Where: `nav/architecture.md`, `items/materials.md`.
   _source: p2 research 2026-12-09 [18][60][32] · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]
   Storms move the night clock earlier.
@@ -151,7 +151,7 @@ Each is also written at its claim in the corpus with `[Contradicted across sourc
   _source: p2 research 2026-12-09 [67][46][34][2] · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Contradicted across sources -- see notes]
 
 ### Unresolved conflicts between sources (P3, the paid expansion; kept as conflicts, neither value picked)
-Each is also written at its claim in the corpus with `[Contradicted across sources -- see notes]`. The eleven numbers are the P3 result's own log (C-P3-1 to C-P3-11). Reference numbers are source numbers from the P3 research run; the numbered list is not part of this guide.
+Each is also written at its claim in the corpus with `[Contradicted across sources -- see notes]`. There are eleven (C-P3-1 to C-P3-11). The numbered list is not part of this guide.
 - **C-P3-1 First sunrise.** The wiki says the Forced Dormancy limit matches the first cycle's sunrise and Time to Sleep's limit starts at 3 days left; Into Indie Games says 14 days; ShowGamer says use the chamber "during the evening or night of the last day"; a forum poster failed on the day before sunrise and says cryosleep was needed 2 days before. Handling: start cryosleep at least 2 days before sunrise, unverified. Where: `mechanics.md`, `sections/last_variable.md`.
   _source: p3 research 2026-12-15 [30][31][63][72][59] · capture: web_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:last-variable · missable: yes_ [Contradicted across sources -- see notes]
 - **C-P3-2 Number of cycles.** About five or six (ShowGamer) versus Cycle 8 and counting (a forum poster). Both come from players. Where: `mechanics.md`.
@@ -178,7 +178,7 @@ Each is also written at its claim in the corpus with `[Contradicted across sourc
 ### P3 statements the guide holds as unverified (single source, not written as claims)
 - "Nothing carries over from a base-game save; no base-game inventory or structures come across": only the low-reliability Last Variable Wiki says this; the Steam forum supports only "does not add to the base game".
   _source: p3 research 2026-12-15 [75][71] · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
-- The research result's own identification of the Oasis as the ninth of the nine arenas, and the proposed `z_lv_` zone ids: the researcher's reading, not a source statement (`nav/architecture.md`, Last Variable zone graph).
+- The identification of the Oasis as the ninth of the nine arenas, and the proposed `z_lv_` zone ids: a reading, not a source statement (`nav/architecture.md`, Last Variable zone graph).
   _source: p3 research 2026-12-15 [7][12][76] · capture: derived · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:last-variable_ [Hypothesis -- unverified]
 - The pairing of each specialist with the research projects he speeds: inferred from the walkthrough's repeated "most scientists need 6 hours, the X finishes in 3 h 45".
   _source: p3 research 2026-12-15 [59][61] · capture: derived · confidence: low · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: dlc:last-variable_ [Single source -- verify · class:editorial-en]
@@ -190,7 +190,7 @@ Each is also written at its claim in the corpus with `[Contradicted across sourc
 - What happens to the other Alters if a specialist is not created; per-specialist lessons (none found).
 - Per-sample coordinates and access conditions per sample; no map exists in text.
 - A Polish, German or Spanish expansion guide (none found by two searches each); the Russian edition of ShowGamer was read and counts as one publication with its English edition.
-- Reddit r/TheAlters: unreachable again (a login wall; the reader tool reported unavailable). `[Reddit source unreachable -- canonical URL: https://www.reddit.com/r/TheAlters/]`
+- Reddit r/TheAlters: unreachable again (a login wall). `[Reddit source unreachable -- canonical URL: https://www.reddit.com/r/TheAlters/]`
 - Base-game gaps still open after P3: per-act day limits, the Mask Upgrade key, the Park with Bench flag, saves in the Interlude and the Oasis.
   _source: p3 research 2026-12-15 [59][69][4] · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Single source -- verify · class:editorial-en]
 - Settled by P3: what a failed sunrise loses (Hotfix 2.2.1, see `nav/architecture.md`); the manual-save rule after 2025-12-08 stays at one review sentence.
@@ -203,7 +203,7 @@ Access checks were made on 2026-12-15. A page's address can name a later area or
 - **TechRaptor beginner tips** -- https://techraptor.net/gaming/guides/alters-last-variable-dlc-guide-beginner-tips -- block type: javascript-dependent (about 300 characters). Use: open in a browser.
 - **9Puz cycle checkpoints and research route** -- https://9puz.com/3055-the-alters-last-variable-guide/ -- block type: HTTP 403. Use: save by hand; it would help settle the cycle count.
 - **GameRant blocked pathways and Obsidian locations** -- the guessed address returned 404 and the Obsidian list page has no address in the fetched text. Use: search by title.
-- **YouTube full walkthroughs and ending videos** -- https://www.youtube.com/watch?v=jFpbQQqUwRA , https://www.youtube.com/watch?v=95HOBDyz9x4 , https://www.youtube.com/watch?v=jYIbeNoO5xM , https://www.youtube.com/watch?v=RcERyplcUXA -- caption requests hit HTTP 429 and were not retried. Use: a later pass.
+- **YouTube full walkthroughs and ending videos** -- https://www.youtube.com/watch?v=jFpbQQqUwRA , https://www.youtube.com/watch?v=95HOBDyz9x4 , https://www.youtube.com/watch?v=jYIbeNoO5xM , https://www.youtube.com/watch?v=RcERyplcUXA -- caption requests hit HTTP 429 and were not retried. Use: not yet read; still unconfirmed.
 - **Steam Community guides and unread forum threads** -- https://steamcommunity.com/app/1601570/discussions/ -- titles and openers only. Use: open the threads.
 - **Reddit r/TheAlters** -- see the gaps above.
 - **The launch post's how-to image** for the base-game ending -- https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1837955055363979 -- an image, text not readable here. Use: view the post in a browser.

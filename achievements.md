@@ -7,8 +7,7 @@
 **stub_fetched:** 2026-12-09
 **stub_count:** 63 (56 base game plus 7 for the paid expansion "The Alters: Last Variable"; Steam states "63 achievements", 27 rare, 54 shown and 9 hidden)
 **recount:** partial -- 26 of the 54 shown names seen on the live Steam page on 2026-12-09 and again on 2026-12-15 (the page renders only the 26 most-unlocked names, so none of the 7 expansion names appears), and all 26 match the corpus names; the 28 other shown names and the 9 hidden ones could not be seen. Coverage reads: partially verified against live platform list (26 of 54), live total 63 equals corpus total 63.
-**completeness check:** done at ingestion against the Stage 0 achievement list (the check's working file is not part of the guide)
-
+**completeness check:** done at ingestion against the Stage 0 achievement list
 Reference numbers `[n]` in the `source` fields are source numbers from the P1 research run, except the seven paid-expansion entries (each marked `spoiler: dlc:last-variable` below), whose numbers are from the P3 research run; the numbered lists are not part of this guide. Trigger text is paraphrased; names are verbatim. Steam percentages are global unlock rates read on 2026-12-09.
 
 Coverage outcome: 63 resolved (56 base game from P1 and P2, 7 paid-expansion entries resolved in P3 on 2026-12-15), 0 deferred, 0 unreachable. The expansion entries' hidden flags (`no` for six, `yes` for one) rest on the Stage 0 mirror; no P3 source states a hidden flag, so they are not independently confirmed. The free updates added no achievement entries: patches 1.1.0, 1.3.0 and 2.1.0 only repaired existing ones. The Steam list's top achievement matches the PlayStation top trophy in idea. The earlier press count of 56 equals the base list; the 7 expansion entries arrived on 2026-07-13.

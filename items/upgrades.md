@@ -64,7 +64,7 @@ _source: p1 research 2026-12-09 [32][3][19][49]; p2 research 2026-12-09 [20][22]
 
 | Module | Fandom wiki value | Other value | tier |
 |---|---|---|---|
-| Gym (Wellbeing, 6x1, mass 20) | 40 Metals, 60 Minerals | a Gamepressure page about saving Ben says 70 Metals and 70 Minerals [24] | progression |
+| Gym (Wellbeing, 6x1, mass 20) | 40 Metals, 60 Minerals | another guide says 70 Metals and 70 Minerals [24] | progression |
 | Recycler (Wellbeing, 2x1, mass 2) | 30 Minerals; 5 Organics per person per day; research [32] | Gamepressure says the limit "depends on number of Alters" and gives 30 Minerals [30] | progression |
 
 _source: p1 research 2026-12-09 [24][30][32] · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Contradicted across sources -- see notes]
@@ -127,4 +127,4 @@ _source: p3 research 2026-12-15 [10][14][17][19][21] · capture: derived · conf
 
 ## Sources
 
-Fandom wiki Modules page https://the-alters.fandom.com/wiki/Modules (English, fetched 2026-12-09, Camoufox render); Gamepressure pages for the Research Lab, Social Room, Infirmary, Rapidium Ark, Radiation Repulsor, base layout and storage (English, 2026-12-09). The numbered list is not part of this guide.
+Fandom wiki Modules page https://the-alters.fandom.com/wiki/Modules (English, fetched 2026-12-09); Gamepressure pages for the Research Lab, Social Room, Infirmary, Rapidium Ark, Radiation Repulsor, base layout and storage (English, 2026-12-09). The numbered list is not part of this guide.

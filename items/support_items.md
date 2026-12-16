@@ -37,7 +37,7 @@ _source: p1 research 2026-12-09 [65][91][99][83] · capture: web_fetch · confid
 
 ## Key story items
 
-- Holo Chip (Act 2): finding it unlocks the Park with Bench module and is a step in the Technician's storyline; it is in a chest among the hologram trees in the Act 2 north area (`nav/z_a2_north.md`). missable: yes.
+- Holo Chip (Act 2): finding it unlocks the Park with Bench module; it is in a chest among the hologram trees in the Act 2 north area (`nav/z_a2_north.md`). missable: yes.
   _source: p1 research 2026-12-09 [3][32] · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: progression · achievement: The Ultimate Builder · achievement-hidden: no · trigger_type: collection · missable: yes_ [Confirmed: 2 sources, 1 language]
 - Scout Badge (Act 3): a pin on the planet surface that the Worker wants. missable: yes.
   _source: p1 research 2026-12-09 [3][37] · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: late-game · entity: jan_worker · entity-status: party · achievement: A place in people's hearts · achievement-hidden: no · trigger_type: branch · missable: yes_ [Confirmed: 2 sources, 1 language]

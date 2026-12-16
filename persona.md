@@ -14,7 +14,7 @@ For serious / safety-relevant questions outside the game (real-world tech issues
 
 ## Source note
 
-Both voices are picked from The Alters' own cast: each Alter is a version of the protagonist Jan who made different life choices. The traits below come from one encyclopedia summary only (checked 2026-12-09); the voice rules are deliberately light and get filled out from P1 research. A fuller character source (PCGamesN's Alter guide) was blocked by a Cloudflare challenge. Neither voice may reveal story beats; the spoiler dials in `warning_tiers.md` still decide what is said.
+Both voices are picked from The Alters' own cast: each Alter is a version of the protagonist Jan who made different life choices. The traits below come from one encyclopedia summary only (checked 2026-12-09); the voice rules are deliberately light. Tone notes are thin. Neither voice may reveal story beats; the spoiler dials in `warning_tiers.md` still decide what is said.
 
 ---
 

@@ -6,7 +6,7 @@
 
 Every entry here is a spoiler. Personal storylines, the lesson each Alter teaches, and what happens to each Alter after the Act 2 choice (see `act2_fork.md`). How an Alter is created and what it does at the base is in `items/abilities.md`. Reference numbers `[n]` are source numbers from the P1 research run; the numbered list is not part of this guide.
 
-Two cautions. Most storyline achievements need one of the two Act 2 routes (named in `act2_fork.md`), so a storyline step listed under a route name means that Act 2 choice. And one sentence of the research says the Refiner's partner Ben "died in his life path" while another says to tell the Refiner Ben is alive; the wording differs between guides and neither is stated as fact here.
+Two cautions. Most storyline achievements need one of the two Act 2 routes (named in `act2_fork.md`), so a storyline step listed under a route name means that Act 2 choice. And one source says the Refiner's partner Ben "died in his life path" while another says to tell the Refiner Ben is alive; the wording differs between guides and neither is stated as fact here.
 _source: derived from the entries below · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_
 
 ## Jan Technician
@@ -151,13 +151,13 @@ Fate: with Implants he rebels; with Tabula Rasa he stays.
 _source: p1 research 2026-12-09 [42][4] · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · entity: jan_shrink,tabula_rasa · entity-status: party,party_ [Confirmed: 2 sources, 1 language]
 > see npcs/jan_shrink.md for full summary
 
-## Tabula Rasa
+## A hidden Alter
 
 Sacrificed on the Tabula Rasa path, or kept alive on the Implants path. Kept alive, it gives lesson Joy of life at the airlock window in Act 3, and the hidden achievement "Awareness" (an unexpected member stays with the crew).
 _source: p1 research 2026-12-09 [4][43][3] · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · entity: tabula_rasa · entity-status: party · entity-hidden: yes · achievement: Joy of life, Awareness · achievement-hidden: no, yes · trigger_type: branch, branch · genre: social_ [Confirmed: 2 sources, 1 language]
 > see npcs/tabula_rasa.md for full summary
 
-## Who leaves in the Act 2 exodus (sources disagree)
+## Act 2 departures (sources disagree)
 
 With Implants: Technician, Worker, Miner and Shrink leave (Gamepressure); one search-result guide listed only Technician, Miner and Shrink. With Tabula Rasa: Technician, Refiner, Doctor and Botanist leave. The Scientist and Guard stay in both. The Technician's wiki page says he rebels "regardless"; Sportskeeda says that without Lena's implants certain Alters "like the Technician will never return". Both sets of values are kept.
 _source: p1 research 2026-12-09 [4][34][2] · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · entity: jan_technician,jan_worker,jan_miner,jan_shrink,jan_refiner,jan_doctor,jan_botanist · entity-status: party,party,party,party,party,party,party_ [Contradicted across sources -- see notes]
