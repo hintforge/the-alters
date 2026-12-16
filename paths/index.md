@@ -46,7 +46,7 @@ _source: derived from `dependencies.md` · capture: derived · confidence: low �
 > **Cross-system dependency** -- see `dependencies.md` SEQ-012: refusing painkillers, the serum and Contemplation Room therapy give lesson Vulnerability.
 _source: derived from `dependencies.md` · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_
 
-## E8: Private Research (single source)
+## E8: An Act 2 choice for one Alter (single source)
 
 Act 2, Scientist: allowing "Private Research" means he asks for Polymers in Act 3 and leads on to the Oasis. Chapter-bound.
 _source: p1 research 2026-12-09 [35] · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · entity: jan_scientist · entity-status: party_ [Single source -- verify · class:community-wiki]

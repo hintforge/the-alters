@@ -157,7 +157,7 @@ Sacrificed on the Tabula Rasa path, or kept alive on the Implants path. Kept ali
 _source: p1 research 2026-12-09 [4][43][3] · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · entity: tabula_rasa · entity-status: party · entity-hidden: yes · achievement: Joy of life, Awareness · achievement-hidden: no, yes · trigger_type: branch, branch · genre: social_ [Confirmed: 2 sources, 1 language]
 > see npcs/tabula_rasa.md for full summary
 
-## Act 2 departures (sources disagree)
+## After the Act 2 choice (sources disagree)
 
 With Implants: Technician, Worker, Miner and Shrink leave (Gamepressure); one search-result guide listed only Technician, Miner and Shrink. With Tabula Rasa: Technician, Refiner, Doctor and Botanist leave. The Scientist and Guard stay in both. The Technician's wiki page says he rebels "regardless"; Sportskeeda says that without Lena's implants certain Alters "like the Technician will never return". Both sets of values are kept.
 _source: p1 research 2026-12-09 [4][34][2] · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · entity: jan_technician,jan_worker,jan_miner,jan_shrink,jan_refiner,jan_doctor,jan_botanist · entity-status: party,party,party,party,party,party,party_ [Contradicted across sources -- see notes]
