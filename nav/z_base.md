@@ -26,9 +26,9 @@ To the surface (airlock), or on a Journey from the Command Center (one-way, Base
 |---|---|---|---|---|
 | (z_base, current act surface zones) | hub-spoke | airlock; outposts linked by pylons give fast travel | none | none |
 | (z_base, next act's z_base) | one-way (Journey) | Organics in the tank at least equal to Base Mass | chapter-bound (the old map and what you did not carry are lost) | none |
-| (z_base, ending) | story-gate | at least one solution for the final-preparation tasks; Ark Sarcophagus; Base Navigation console | permanent (PONR 2) | late-game |
+| (z_base, ending) | story-gate | at least one solution for the final-preparation tasks; Ark Sarcophagus; Base Navigation console | permanent (PONR 2) | story |
 
-_source: p2 research 2026-12-09 [5][36][20][21][1][41][30] · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Confirmed: 2 sources, 1 language]
+_source: p2 research 2026-12-09 [5][36][20][21][1][41][30] · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Confirmed: 2 sources, 1 language]
 
 ## Entry tips (3 max)
 
@@ -63,7 +63,7 @@ _source: derived from `dependencies.md` · capture: derived · confidence: low �
 |---|---|---|---|
 | F1 | Activate the beacon (the signal now goes through) | after the climb | late-game |
 | F2 | Final Preparations: at least one solution for each of the two final tasks (The Rescue Team: explosive charges or sleeping gas; The Takeover: autopilot or the RAT) | the tasks lock afterwards | story |
-| F3 | Research the Ark Sarcophagus, then build it (the build costs 40 Rapidium) | | late-game |
+| F3 | Research the Ark Sarcophagus, then build it (the build costs 40 Rapidium) | | story |
 | F4 | Base Navigation console in the Command Center: point of no return 2 | blocks exploring, quests and base management and stops time; hold the "finalize preparations" option to start the sequence | late-game |
 | F5 | Last Goodbyes (remaining Alters) | | story |
 | F6 | Comms call, step outside through the airlock to the rescue team, epilogue | | story |

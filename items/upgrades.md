@@ -55,10 +55,10 @@ _source: derived from `dependencies.md` · capture: derived · confidence: low �
 | Small Storage | Storage | 2x2 | 28 | 30 | -- | -- | -- | +120 capacity | none |
 | Medium Storage | Storage | 8x1 | 65 | 60 | 10 | -- | -- | +300 capacity | none |
 | Large Storage | Storage | 8x2 | 140 | 150 | 40 | -- | -- | +700 capacity; research needs Medium Storage first, then consumes one Planetary Sample | progression |
-| Ark Sarcophagus | Storage | 4x2 | 13 | 30 | -- | 40 | -- | Act 3; needs free slots | late-game |
+| Ark Sarcophagus | Storage | 4x2 | 13 | 30 | -- | 40 | -- | Act 3; needs free slots | story |
 | Materializer | Storage | 4x3 | 24 | 20 | 40 | 30 | -- | Act 3 task "Sky's the Limit" | late-game |
 
-_source: p1 research 2026-12-09 [32][3][19][49]; p2 research 2026-12-09 [20][22] · capture: browser_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:community-wiki]
+_source: p1 research 2026-12-09 [32][3][19][49]; p2 research 2026-12-09 [20][22] · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Single source -- verify · class:community-wiki]
 
 ## Module costs: sources disagree
 

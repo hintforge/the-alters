@@ -1,4 +1,4 @@
-# Nav -- z_a3_rebel (the rebels' hideout; base game, not the expansion)
+# Nav -- an optional Act 3 camp (base game, not the expansion)
 
 **status:** research-integrated
 **last_reconciled:** 2026-12-15
@@ -94,4 +94,4 @@ _source: p2 research 2026-12-09 [30][33] · capture: web_fetch · confidence: me
 
 ## Sources
 
-Fandom wiki The Aftermath; Into Indie Games Act 3 walkthrough; gamesfuze and deltiasgaming rebel-base guides; PPE.pl "Konsekwencje" and Act 3 pages (Polish); guides4gamers Alien Planet map; ODEEN "REBELS" Part 17 (YouTube captions).
+Fandom wiki The Aftermath; Into Indie Games Act 3 walkthrough; gamesfuze and deltiasgaming Act 3 location guides; PPE.pl "Konsekwencje" and Act 3 pages (Polish); guides4gamers Alien Planet map; ODEEN Part 17 (YouTube captions).
