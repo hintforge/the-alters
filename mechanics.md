@@ -120,7 +120,7 @@ _source: derived from `items/materials.md` · capture: derived · confidence: lo
 Rapidium Arks are storage modules whose count shapes the ending; see `paths/index.md` (E2) and `endings/index.md`. Rapidium Ark and Ark Sarcophagus are different modules.
 _source: p1 research 2026-12-09 [6][1][32] · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Confirmed: 2 sources, 1 language]
 
-## Paid expansion "The Alters: Last Variable": cycles and cryosleep (P3)
+## Paid expansion "The Alters: Last Variable": cycles and cryosleep
 
 The expansion has no acts and no Journey. Its rules differ from the base game's day clock above; reference numbers `[n]` on `_source:` lines that start `p3 research` are source numbers from the P3 research run; the numbered list is not part of this guide. The expansion base is fixed and underground, does not move, and is not the base game's mobile base.
 _source: p3 research 2026-12-15 [1][69][24] · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:last-variable_ [Confirmed: 3 sources, 1 language]

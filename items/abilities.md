@@ -84,7 +84,7 @@ _source: p1 research 2026-12-09 [4][43][3] · capture: web_fetch · confidence: 
 Whether it takes one of the optional Alter slots was not found in any source read.
 _source: derived from `limitations.md` · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · entity: tabula_rasa · entity-status: party · entity-hidden: yes_
 
-## The four specialists of the paid expansion (P3)
+## The four specialists of the paid expansion
 
 Expansion only: the Geologist, Biologist, Chemist and Physicist are created at the Quantum Computer once the Research Lab is repaired and "New Branching Procedure" (2 h) is researched; each costs 20 Rapidium and the Quantum Computer starts with 2 slots. They are separate from the base Alters of similar role: the wiki says each shares skills with base roles (Geologist = Miner + Shrink, Biologist = Botanist + Doctor, Chemist = Refiner + Doctor, Physicist = Technician + Worker). Per-entity files: `npcs/jan_geologist.md`, `npcs/jan_physicist.md`, `npcs/jan_chemist.md`, `npcs/jan_biologist.md`.
 _source: p3 research 2026-12-15 [63][59][56][25][26][27][28] · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:last-variable · entity: jan_geologist,jan_physicist,jan_chemist,jan_biologist · entity-status: party,party,party,party_ [Confirmed: 3 sources, 1 language]

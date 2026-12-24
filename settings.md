@@ -34,7 +34,7 @@ _source: p1 research 2026-12-09 [52] · capture: web_fetch · confidence: medium
 A colour-blind mode is not native, according to PCGamingWiki.
 _source: p1 research 2026-12-09 [52] · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
 
-## Paid expansion and patches (P3)
+## Paid expansion and patches
 
 Relax Mode and other settings: nothing expansion-specific was found. The expansion's patches (2.0.1 launch with a sharpness slider and upscaler updates; 2.0.1.182; 2.0.2 with a Frame Generation fix; 2.1.0 with a frame cap; 2.2.0 with Photo Mode screenshots and a Steam Deck default upscaler; Hotfix 2.2.1) are in `sections/last_variable.md`.
 _source: p3 research 2026-12-15 [1][2][3][4][5][6] · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:official-pr]

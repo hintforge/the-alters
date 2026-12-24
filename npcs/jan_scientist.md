@@ -34,7 +34,7 @@ Bound achievements and lessons: see `achievements.md` (spoiler-gated).
 
 One of his lessons is missable in Act 1; see `sections/missables.md`.
 
-## Zone-file facts (P2)
+## Facts by zone
 
 Act 1: the Research Lab is only buildable after he exists, and he researches "Crossing the Lava River" and "Bridge Anchor" (`nav/z_a1_base.md`, `nav/z_a1_lava.md`). Act 2: he suggests the Gravity Sensor after you approach the Great Anomaly, and his filter conversation unlocks the Neutralizer Tower research (`nav/z_a2_canyon.md`).
 _source: p2 research 2026-12-09 [28][63][38][7][29] · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: jan_scientist · entity-status: party_ [Single source -- verify · class:editorial-en]
@@ -42,7 +42,7 @@ _source: p2 research 2026-12-09 [28][63][38][7][29] · capture: web_fetch · con
 Interlude: you wake in the Womb with him and he re-tunes navigation to follow lights (`nav/z_interlude.md`). Act 3: he waits at the climb point of the Interal Tree and researches "Beacon Blockade" (`nav/z_a3_tree.md`, `nav/z_a3_base.md`); in the wiki's account of the first beacon placement he theorises the barrier after the beacon fails; when his private research was allowed he leaves for a night, returns and marks the Oasis path on your map (`nav/z_oasis.md`).
 _source: p2 research 2026-12-09 [35][62][34][30][37][42] · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · entity: jan_scientist · entity-status: party_ [Single source -- verify · class:community-wiki]
 
-## Paid expansion "The Alters: Last Variable" (P3)
+## Paid expansion "The Alters: Last Variable"
 
 The expansion's premise is the base-game ending in which he stays on the planet. It rests on the optional Act 3 task "The Meaning of Life": it needs all of his previous optional tasks done, and in Final Preparations he asks to stay; the player may refuse. The wiki calls staying "canonical" because the expansion continues it; the official launch post says the same premise in other words.
 _source: p3 research 2026-12-15 [54][9][1] · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · entity: jan_scientist · entity-status: party_ [Confirmed: 2 sources, 1 language]

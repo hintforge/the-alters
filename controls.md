@@ -25,7 +25,7 @@ _source: p1 research 2026-12-09 [101][52][9] · capture: web_fetch · confidence
 
 No source states a recommended remap or discusses accessibility rebinds: `[unlock-chain incomplete -- container/tier unknown]`.
 
-## Paid expansion (P3)
+## Paid expansion
 
 No expansion-specific controls were found. ShowGamer notes that a Drill is needed to cut rock and, after the research, root barriers, and that Suit Batteries are used for climbs and energy barriers.
 _source: p3 research 2026-12-15 [59] · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: dlc:last-variable_ [Single source -- verify · class:editorial-en]

@@ -4,7 +4,7 @@
 **last_reconciled:** 2026-12-15
 **research_run:** P2 (2026-12-09)
 
-**Type:** main-story zone (branch of `z_a2_canyon`; zone id added in P2)
+**Type:** main-story zone (branch of `z_a2_canyon`)
 **Linear?:** no
 **Chapter:** Act 2
 

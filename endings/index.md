@@ -73,7 +73,7 @@ _source: p1 research 2026-12-09 [80][2] · capture: web_fetch · confidence: med
 The paid expansion "The Alters: Last Variable" continues the ending in which the Scientist stays (the optional Act 3 task "The Meaning of Life", see `../paths/index.md` E16); the wiki adds a safe-shelter remark that applies if all the rebels rejoined the crew. Its own endings are in the next section.
 _source: p1 research 2026-12-09 [34][35]; p3 research 2026-12-15 [54][1] · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · entity: jan_scientist · entity-status: party_ [Confirmed: 2 sources, 1 language]
 
-## The paid expansion's endings (P3)
+## The paid expansion's endings
 
 One decision matters: the last JanBot conversation in the final task. Earlier choices and dialogue have no consequence. Two endings, no secret ending; either grants the achievement "The reason I stayed" (unlocking one is enough).
 _source: p3 research 2026-12-15 [59][62][68][74] · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: dlc:last-variable · entity: jan_scientist · entity-status: party · achievement: The reason I stayed · achievement-hidden: no · trigger_type: progression_ [Confirmed: 3 sources, 1 language]

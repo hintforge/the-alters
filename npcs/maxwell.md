@@ -26,7 +26,7 @@ _source: derived from `sections/act_1.md`, `sections/act_2.md` and `paths/index.
 On the Tabula Rasa route Maxwell takes over: he revives Project Elah, keeps the Rapidium and the Alters, gives Jan a new identity at a secret site and Lucas leaves; the achievement "Maxwell's Path" belongs to it. Details: `endings/index.md` (T-1, T-2).
 _source: derived from `endings/index.md` and `paths/act2_fork.md` · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · entity: maxwell · entity-status: friendly_
 
-## Zone-file facts (P2)
+## Facts by zone
 
 Rapidium Ark 1 (120 Rapidium) unlocks the call to Maxwell, who sends the unfinished Bridge Anchor blueprints (`nav/z_a1_base.md`, `nav/z_a1_lava.md`).
 _source: p2 research 2026-12-09 [28][63] · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: maxwell · entity-status: friendly_ [Confirmed: 2 sources, 2 languages]

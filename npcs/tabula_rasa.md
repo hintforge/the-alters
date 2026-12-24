@@ -33,7 +33,7 @@ Bound achievements, including secret ones: see `achievements.md` (spoiler-gated)
 
 Scenario-locked by the Act 2 route; see `sections/missables.md`.
 
-## Zone-file facts (P2)
+## Facts by zone
 
 The Act 2 treatment choice is a point of divergence on the way out of the canyon: it shapes who leaves the base and which endings exist (`nav/z_a2_canyon.md`). In Act 3 the choice decides whether the Technician refuses to return and asks for a pylon link (`nav/z_a3_rebel.md`).
 _source: p2 research 2026-12-09 [38][7][33][62][30][68] · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · entity: tabula_rasa · entity-status: party · entity-hidden: yes_ [Single source -- verify · class:editorial-en]

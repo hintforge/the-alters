@@ -173,7 +173,7 @@ _source: derived from the Branch section below and `paths/act2_fork.md` · captu
 - **source:** [3][82][47]
 - **capture-method:** web_fetch
 - **confidence:** medium
-- **notes:** Steam 30.2%. Optional exploration, so discovery is the alternative type. The map direction of the base is contradicted across sources (P2). [Contradicted across sources -- see notes]
+- **notes:** Steam 30.2%. Optional exploration, so discovery is the alternative type. The map direction of the base is contradicted across sources. [Contradicted across sources -- see notes]
 
 ### Who else is there?
 - **id:** who_else_is_there

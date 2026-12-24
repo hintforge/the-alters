@@ -35,7 +35,7 @@ _source: derived from the npcs/ files · capture: derived · confidence: low · 
 
 _source: derived from `npcs/tabula_rasa.md` · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_
 
-Paid expansion "The Alters: Last Variable" (P3, 2026-12-15): four specialist Alters, expansion only. They are created at the Quantum Computer for 20 Rapidium each and are not part of the base game's six-slot roster.
+Paid expansion "The Alters: Last Variable": four specialist Alters, expansion only. They are created at the Quantum Computer for 20 Rapidium each and are not part of the base game's six-slot roster.
 _source: derived from the four npcs/jan_* expansion files · capture: derived · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:last-variable_
 
 | entity-id | display name | entity-status | status | first-encounter zone | missable |

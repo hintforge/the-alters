@@ -29,7 +29,7 @@ _source: derived from `paths/act2_fork.md` · capture: derived · confidence: lo
 Lena's help is needed for "Saving Ben" (Refiner) and "Her last wish" (Technician) in Act 3; Lucas's calls carry her questions to the Botanist (lesson Reliance). In the endings she is promoted but refuses to talk to Jan, or testifies for him as head of Rapidium Technologies on the Tabula Rasa route, and the Botanist may get together with her. Details: `paths/alter_storylines.md`, `endings/index.md`.
 _source: derived from `paths/alter_storylines.md` and `endings/index.md` · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · entity: lena · entity-status: friendly_
 
-## Zone-file facts (P2)
+## Facts by zone
 
 Journey 1: repair the Comms Room and talk to Lucas and Lena.
 _source: p2 research 2026-12-09 [27] · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none · entity: lena,lucas · entity-status: friendly,friendly_ [Single source -- verify · class:editorial-en]

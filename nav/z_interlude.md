@@ -6,7 +6,7 @@ enemy-tier 1, puzzle-tier 1
 **last_reconciled:** 2026-12-15
 **research_run:** P2 (2026-12-09)
 
-**Type:** main-story zone (scripted; zone id added in P2)
+**Type:** main-story zone (scripted)
 **Linear?:** yes
 **Chapter:** Interlude
 

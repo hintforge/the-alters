@@ -24,7 +24,7 @@ Technician, Scientist, Refiner, Botanist and Doctor (plus the Shrink) with Impla
 _source: p1 research 2026-12-09 [84][3] · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · entity: jan_technician,jan_scientist,jan_refiner,jan_botanist,jan_doctor,jan_shrink · entity-status: party,party,party,party,party,party_ [Single source -- verify · class:editorial-en]
 > see npcs/jan_scientist.md for full summary
 
-## Paid expansion: which specialist first (P3)
+## Paid expansion: which specialist first
 
 ShowGamer, Into Indie Games and Loot Level Chill all create the Geologist first (metal), then the Physicist. No source says a creation order is required. This is a recommendation, not a rule.
 _source: p3 research 2026-12-15 [59][63][69] · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:last-variable · entity: jan_geologist,jan_physicist · entity-status: party,party_ [Confirmed: 3 sources, 1 language]

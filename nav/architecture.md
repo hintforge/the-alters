@@ -22,7 +22,7 @@ vector-extensions: npcs, endings, paths, optional_zones
 
 Version note (2026-12-09): game version: latest (2.2.x). The Steam news feed on 2026-12-09 shows the newest dated patch is Hotfix 2.2.1 (2026-09-10), after Patch 2.2.0 (2026-08-18), Patch 2.1.0 (2026-07-30), Hotfix 2.0.2 (2026-07-23), Hotfix 2.0.1.182 (2026-07-17) and the Last Variable launch (2026-07-13). The press name "2.0.1" is the first post-expansion build, not the newest. The exact Steam build id (depot or buildid) could not be confirmed. A legacy Steam beta branch `last_variable_2.0.1` exists for rollback with save compatibility.
 
-Paid expansion (P3, 2026-12-15): "The Alters: Last Variable" (Steam app 3237520, released 2026-07-13) is covered by this corpus. Every patch from 2.0.1 to 2.2.1 was re-read on the Steam news feed; Hotfix 2.2.1 (2026-09-10) is still the newest. The expansion has no acts: it plays in cycles (`../mechanics.md`).
+Paid expansion: "The Alters: Last Variable" (Steam app 3237520, released 2026-07-13) is covered by this corpus. Every patch from 2.0.1 to 2.2.1 was re-read on the Steam news feed; Hotfix 2.2.1 (2026-09-10) is still the newest. The expansion has no acts: it plays in cycles (`../mechanics.md`).
 _source: p3 research 2026-12-15 [1][2][3][4][5][6] · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:official-pr]
 
 ## Vector extensions
@@ -118,7 +118,7 @@ _source: p2 research 2026-12-09 [38][7][33][62] · capture: web_fetch · confide
 - `missable-trigger` -- passing locks out a missable item or quest in another zone
 - `point-of-divergence` -- choice gate; alternative branch becomes unreachable
 
-### Last Variable zone graph (paid expansion, P3)
+### Last Variable zone graph (paid expansion)
 
 The expansion is a separate campaign with its own fixed underground base, so this graph has no link to the base game's graph above. No public zone graph exists; the nodes are the wiki's region names, and the zone ids (starting `z_lv_`) are this guide's own labels. The wiki lists eight regions that take a Terraformer; the ninth arena the store text counts is read here as the Oasis itself, which is the guide's reading, not a source statement.
 _source: p3 research 2026-12-15 [9][12][15][59][7] · capture: web_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:last-variable_ [Hypothesis -- unverified]
@@ -237,7 +237,7 @@ _source: p1 research 2026-12-09 [65][81][82][83][91][100][99]; p2 research 2026-
 
 _source: p1 research 2026-12-09 [6][84][3][49]; p2 research 2026-12-09 [29][9][67] · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: late-game_ [Single source -- verify · class:editorial-en]
 
-### Enumerable collectibles by type (P2)
+### Enumerable collectibles by type
 
 | Item | Expected total | Located | Notes | tier |
 |---|---|---|---|---|
@@ -253,7 +253,7 @@ _source: p2 research 2026-12-09 [31][46][66][29][67][11][47][14][34][2] · captu
 Marker totals on guides4gamers: Climb Spots High 17, Medium 53; Collectible containers 12; Damaged Chips 3; Energy Walls 6; Enriched Metals 4; Following Anomalies 35; Interal Veins 10; Metals 25; Minerals 11; Movies 9; Organics 14; Planetary Samples 10; Prism Anomalies 3; Pulsating 12; Rapidium 12; Rock Blockades 28; Static Anomalies 62; Task Related 17; Tasks 60; Time Anomalies 9.
 _source: p2 research 2026-12-09 [46] · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:editorial-en]
 
-### Planetary samples of the paid expansion (P3)
+### Planetary samples of the paid expansion
 
 Sample types (wiki / ShowGamer names): Electro Algae, Polymer Gas, Obsidian Crystal, Old Tech Remains / Old Technology Debris, Fungi / Mushroom. Samples are not used up by experiments and accumulate. A location-organised list exists only in ShowGamer (no map); the counts below are a tally of its text, and no coordinates exist in any source (`[location inventory incomplete]`).
 _source: p3 research 2026-12-15 [14][59] · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: dlc:last-variable_ [Confirmed: 2 sources, 1 language]
@@ -331,7 +331,7 @@ _source: p3 research 2026-12-15 [4][30][31] · capture: web_fetch · confidence:
 In the expansion, failing the Forced Dormancy or Time to Sleep task is a game over (`../sections/last_variable.md`).
 _source: p3 research 2026-12-15 [4][30][31] · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:last-variable_ [Confirmed: 2 sources, 1 language]
 
-Saves in the paid expansion (P3): an expansion review reports the post-update engine rule as "limited saves return, though you can save and exit at any time now, not just at the start of a new day" (one editorial source; whether the 2025-12-08 manual-save rule works this way in the base game is not tested). This is the only wording found for the manual-save gap.
+Saves in the paid expansion: an expansion review reports the post-update engine rule as "limited saves return, though you can save and exit at any time now, not just at the start of a new day" (one editorial source; whether the 2025-12-08 manual-save rule works this way in the base game is not tested). This is the only wording found for the manual-save gap.
 _source: p3 research 2026-12-15 [69] · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:editorial-en]
 
 ### Returning to base and fast travel (game-wide)
@@ -346,7 +346,7 @@ _source: p3 research 2026-12-15 [69] · capture: web_fetch · confidence: medium
   _source: p2 research 2026-12-09 [29] · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:editorial-en]
 - Point of no return 1 blocks fast travel, base return and outposts until the Fragmenting Device is placed; point of no return 2 blocks them for good.
   _source: p2 research 2026-12-09 [1] · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:editorial-en]
-- Whether fast travel advances the clock was not re-confirmed in P2; Into Indie Games shows fast travel used mid-day.
+- Whether fast travel advances the clock was not re-confirmed; Into Indie Games shows fast travel used mid-day.
   _source: p2 research 2026-12-09 [27] · capture: derived · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Hypothesis -- unverified]
 - Evening: a warning at 20:00 gives 1 minute to return to base, so look for fast-travel points; PPE says after a storm return by 19:00 and after 20:00 you cannot be outside; the wiki says radiation is deadly 21:00 to 6:00 and the airlock locks in those hours. Use 20:00 as the safe rule.
   _source: p2 research 2026-12-09 [18][60][32] · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]
@@ -374,7 +374,7 @@ _source: derived from `dependencies.md` · capture: derived · confidence: low �
 
 _source: p2 research 2026-12-09 [8][5][13][27][28][70][29][6][15][57][22][30][33][1][2][34][41] · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:editorial-en]
 
-### Last Variable support table (P3)
+### Last Variable support table
 
 | Zone | Save | Return to base | Fast travel | Hub access point |
 |---|---|---|---|---|
@@ -449,7 +449,7 @@ _source: p2 research 2026-12-09 [27][13][28][23] · capture: web_fetch · confid
 > **Cross-system dependency** -- see `dependencies.md` DEP-005: Planetary Samples come only from the ten Interal Veins, and more research wants a sample than exist.
 _source: derived from `dependencies.md` · capture: derived · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_
 
-### Locks and keys of the paid expansion (P3)
+### Locks and keys of the paid expansion
 
 Same rules as above: every row has a key or `key: unknown`. Rows are grouped by how late in the expansion they sit. Reference numbers are source numbers from the P3 research run; the numbered list is not part of this guide.
 _source: derived from the tables below · capture: derived · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_

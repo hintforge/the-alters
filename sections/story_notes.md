@@ -22,7 +22,7 @@ _source: derived from the claims in `act_2.md`, `../paths/alter_storylines.md` a
 - The Scientist asks to stay on the planet; the Guard and the Scientist argue over Quantum Computer data; the rebels at the foot of the huge tree can be helped and persuaded back (Implants route); the Interal Tree climb frees the beacon from the Prism Anomaly barrier; Final Preparations, Last Goodbyes (the Alters hide in the Ark Sarcophagus; the Botanist may offer to swap places with Jan) and Final Decisions with the rescue team follow. The endings are in `../endings/index.md`.
 _source: derived from the claims in `act_3.md`, `../endings/index.md` and `../paths/alter_storylines.md` · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: lore · spoiler: story_
 
-## Paid expansion "The Alters: Last Variable" (P3)
+## Paid expansion "The Alters: Last Variable"
 
 - The premise continues the base-game ending in which the Scientist stays (`last_variable.md`, `../paths/index.md` E16).
   _source: derived from the claims in `last_variable.md` and `../paths/index.md` · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: lore · spoiler: story_

@@ -54,7 +54,7 @@ _source: derived from `dependencies.md` · capture: derived · confidence: low �
 > **Cross-system dependency** -- see `dependencies.md` PON-004: the rebels' hideout must be reached and supplied before the storms or its Alters die (the deadline storm is disputed, limitations.md).
 _source: derived from `dependencies.md` · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_
 
-## Per-zone missables (P2)
+## Per-zone missables
 
 | Item | Type | Latest safe point | Documented in | tier |
 |---|---|---|---|---|
@@ -69,7 +69,7 @@ _source: derived from `dependencies.md` · capture: derived · confidence: low �
 
 _source: derived from the `missable: yes` claims of the per-zone files named in the last column · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_
 
-## Paid expansion "The Alters: Last Variable" (P3)
+## Paid expansion "The Alters: Last Variable"
 
 Reference numbers are source numbers from the P3 research run; the numbered list is not part of this guide. Early rows:
 

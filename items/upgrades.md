@@ -97,7 +97,7 @@ _source: derived from `dependencies.md` · capture: derived · confidence: low �
 
 _source: p1 research 2026-12-09 [17][19][20][3] · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · achievement: Look at all this new space!, Jan's Moving Village · achievement-hidden: no, no · trigger_type: progression, progression_ [Single source -- verify · class:editorial-en]
 
-Per-level expansion costs (P2): Tier 2 costs 60 Metals + 40 Minerals (Organics Tank 450), Tier 3 costs 120 Metals + 100 Minerals (tank 700), Tier 4 costs 240 Metals + 200 Minerals (tank 800); the tank is 300 at the start. Values may vary by patch.
+Per-level expansion costs: Tier 2 costs 60 Metals + 40 Minerals (Organics Tank 450), Tier 3 costs 120 Metals + 100 Minerals (tank 700), Tier 4 costs 240 Metals + 200 Minerals (tank 800); the tank is 300 at the start. Values may vary by patch.
 _source: p2 research 2026-12-09 [36][28][20][21] · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Confirmed: 3 sources, 1 language]
 
 The maximum slot-grid size per base level was not found: `[unlock-chain incomplete -- container/tier unknown]`.
@@ -122,7 +122,7 @@ _source: derived from `dependencies.md` · capture: derived · confidence: low �
 
 ## Last Variable-only modules (paid expansion)
 
-The expansion's modules, structures and resources are in `last_variable.md` (researched in P3, 2026-12-15); this base-game table does not list them.
+The expansion's modules, structures and resources are in `last_variable.md` (researched 2026-12-15); this base-game table does not list them.
 _source: p3 research 2026-12-15 [10][14][17][19][21] · capture: derived · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:last-variable_
 
 ## Sources

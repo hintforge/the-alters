@@ -34,7 +34,7 @@ Bound achievements and lessons: see `achievements.md` (spoiler-gated).
 
 Some of his events are missable; see `sections/missables.md`.
 
-## Zone-file facts (P2)
+## Facts by zone
 
 Act 1: after the first Alter is created, the Technician must be talked to for the Damaged Chip to be repaired into a Qubit Chip (`nav/z_a1_base.md`, `nav/architecture.md` L-5). Act 2: he asks for the Park with Bench in the "Green Refuge" task; his exact flag is unknown (`nav/z_a2_north.md`).
 _source: p2 research 2026-12-09 [23][28][9][29] · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: jan_technician · entity-status: party_ [Confirmed: 2 sources, 1 language]

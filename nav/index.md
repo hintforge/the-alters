@@ -29,7 +29,7 @@ For the cross-zone structural backbone -- zone graph, edges, support topology, l
 
 _source: derived from the files listed · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_
 
-Paid expansion "The Alters: Last Variable" (P3, 2026-12-15): one file per expansion zone. These are separate from the base-game files above.
+Paid expansion "The Alters: Last Variable": one file per expansion zone. These are separate from the base-game files above.
 
 | File | Type | Linear? | Status |
 |---|---|---|---|

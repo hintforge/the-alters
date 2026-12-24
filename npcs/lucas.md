@@ -29,7 +29,7 @@ _source: derived from `sections/act_1.md` and `paths/index.md` (E2) · capture: 
 His call carries Lena's questions to the Botanist (lesson Reliance, time-limited). The RAT needs his goodwill: talk to him each time and build Rapidium Arks. He may testify on Jan's "temporary insanity", admit he hacked the ship, or leave and stop answering on the Maxwell route. Details: `paths/alter_storylines.md`, `endings/index.md`.
 _source: derived from `paths/alter_storylines.md` and `endings/index.md` · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · entity: lucas · entity-status: friendly_
 
-## Zone-file facts (P2)
+## Facts by zone
 
 Journey 1: repair the Comms Room and talk to Lucas and Lena (see `npcs/lena.md`). In the final sequence, "Let the Rat In via Lucas" is one of the two options for the Takeover task (`nav/z_base.md`).
 _source: p2 research 2026-12-09 [27][41] · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · entity: lucas · entity-status: friendly_ [Single source -- verify · class:editorial-en]
