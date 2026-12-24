@@ -1,7 +1,7 @@
 # The Alters -- Architecture
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-15
+**last_reconciled:** 2026-12-24
 **research_run:** P1 (2026-12-09), P2 (2026-12-09) and P3 (2026-12-15)
 
 The paid expansion "The Alters: Last Variable" is mapped in its own sections at the end of the zone graph, the optional content, the support topology and the locks tables (zone ids starting `z_lv_`); the base game's tables above them are unchanged except where P3 settled a gap.
@@ -467,7 +467,7 @@ _source: p3 research 2026-12-15 [59][63][58][10][30][72][15][36] · capture: web
 
 | ID | Lock (zone: description) | Key required | Key source | Visible before key | Notes |
 |---|---|---|---|---|---|
-| LV-7 | z_lv_base: Quantum Computer locked | `key: unknown` (sources disagree: ask JanBot to remove the lock, or JanBot cannot and you reprogram it yourself); then the research New Branching Procedure (2 h, 20 Rapidium) [32][59][63] | Research Lab | yes | the lock opens only after the Lab is repaired and the research runs (C-P3-4) |
+| LV-7 | z_lv_base: Quantum Computer locked | `key: ask JanBot about it, then repair the Research Lab` (the wiki's task More Eggheads Needed lists both steps in this order, read 2026-12-24); then the research New Branching Procedure (2 h, 20 Rapidium) [32][59][63] | Research Lab | yes | the lock opens only after the Lab is repaired and the research runs |
 
 _source: p3 research 2026-12-15 [32][59][63] · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:last-variable_ [Contradicted across sources -- see notes]
 

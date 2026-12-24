@@ -1,7 +1,7 @@
 # The Alters -- Achievements
 
 **status:** research-integrated
-**last_reconciled:** 2026-12-15
+**last_reconciled:** 2026-12-24
 **research_run:** P1 and P2 (2026-12-09); P3 (2026-12-15) for the seven expansion entries
 **stub_source:** Steam (the achievements list as mirrored by VGTimes at Stage 0; checked on 2026-12-09 against Steam's own page https://steamcommunity.com/stats/1601570/achievements and its global-percentage API)
 **stub_fetched:** 2026-12-09
@@ -1119,7 +1119,7 @@ _source: derived from the Branch section below and `paths/act2_fork.md` · captu
 - **trigger:** create the same Alter a second time (wiki list); one low-reliability site says "re-creating a deceased Alter"
 - **missable:** no
 - **ponr-window:** n/a
-- **prereqs:** depends on the Field Lab slot rule: after an Alter is sent to a Field Lab the wiki says another version can be created at once, GameRant says the assigned Alter is not supposed to return, ShowGamer says he can be recreated only if he dies (C-P3-5)
+- **prereqs:** depends on the Field Lab slot rule: after an Alter is sent to a Field Lab he does not come back, but another version of the same branch can be created at once (`items/abilities.md`)
 - **vector-binding:** `items/abilities.md` (the four specialists, duplicates) and `items/last_variable.md`
 - **enemy-tier:** 2
 - **puzzle-tier:** 2

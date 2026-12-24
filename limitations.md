@@ -1,7 +1,7 @@
 # The Alters -- Limitations & Blocked Sources
 
 **status:** research-integrated
-**last_reconciled:** 2026-12-15
+**last_reconciled:** 2026-12-24
 
 Sources I found that look useful but couldn't fully fetch -- paywalls, Cloudflare, age gates, video-only content, etc. URLs preserved so the player (or another contributor) can open them in a real browser.
 
@@ -104,18 +104,10 @@ Each conflict is also written at the claim in the corpus with `[Contradicted acr
   _source: derived from the endings claims in `endings/index.md` · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_
 - **Rapidium Arks needed for the best Rapidium outcome.** Sportskeeda and Critical Hits (Portuguese): at least 3 Arks. VGTimes (Russian): 5 or more, and fewer than 5 gives food riots. Polish PPE guide: build all 5 (page title says 6, text says 5), the last three best in Act 3 at base level 4. Where: `endings/index.md`, `paths/index.md`.
   _source: derived from the Rapidium Ark claims in `endings/index.md` and `paths/index.md` · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_
-- **Who leaves in the Act 2 exodus.** Implants: Technician, Worker, Miner, Shrink (Gamepressure) versus Technician, Miner, Shrink (one guide); Tabula Rasa: Technician, Refiner, Doctor, Botanist. Fandom says the Technician rebels "regardless".
-  _source: derived from `paths/act2_fork.md` and `paths/alter_storylines.md` · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_
-- **Gym module cost.** Fandom Modules table 40 Metals + 60 Minerals; a Gamepressure page 70 Metals + 70 Minerals. Where: `items/upgrades.md`.
-  _source: derived from the module-cost claims in `items/upgrades.md` · capture: derived · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_
-- **Sentence length after gas without Lucas.** VGTimes 10 to 15 years; Fandom 12 to 18 months (with the RAT). Where: `endings/index.md`.
-  _source: derived from the endings claims in `endings/index.md` · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_
 - **Does Rapidium reach the corporation on all Implants endings.** Gamepressure yes; Sportskeeda diverted to startups if Lucas helps.
   _source: derived from the endings claims in `endings/index.md` · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_
 - **Key bindings and remapping.** Prima says controls cannot be remapped; Magic Game World and Ludo say they can. Several keys disagree (Alters panel T versus R, task panel Y versus T, tool wheel G versus Q). Where: `controls.md`.
   _source: derived from the claims in `controls.md` · capture: derived · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_
-- **Collectible owners and acts.** Soccer Ball: Miner's gift (Fandom, guides4gamers) versus Worker's (IntoIndieGames). Skipping Rope: Prologue (IntoIndieGames) versus Act 3 (Polish guide). Where: `items/support_items.md`.
-  _source: derived from the claims in `items/support_items.md` · capture: derived · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_
 - **Best first Alters.** Gamepressure Technician, Scientist, Refiner, Worker, Doctor; PCGamesN (snippet only) Miner and Scientist; Gamesfuze Scientist and Botanist; Prima Scientist second. Opinion, not fact; kept in `items/builds.md`.
   _source: derived from the claims in `items/builds.md` · capture: derived · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_
 - **Achievement count wording.** The community wiki sentence says 6 expansion achievements but lists 7; the Steam page and the global-percentage API settle it at 63 (56 base plus 7 expansion).
@@ -151,17 +143,13 @@ Each is also written at its claim in the corpus with `[Contradicted across sourc
   _source: p2 research 2026-12-09 [67][46][34][2] · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Contradicted across sources -- see notes]
 
 ### Unresolved conflicts between sources (P3, the paid expansion; kept as conflicts, neither value picked)
-Each is also written at its claim in the corpus with `[Contradicted across sources -- see notes]`. There are eleven (C-P3-1 to C-P3-11). The numbered list is not part of this guide.
+Each is also written at its claim in the corpus with `[Contradicted across sources -- see notes]`. There were eleven (C-P3-1 to C-P3-11); numbers 4 and 5 were settled on 2026-12-24. The numbered list is not part of this guide.
 - **C-P3-1 First sunrise.** The wiki says the Forced Dormancy limit matches the first cycle's sunrise and Time to Sleep's limit starts at 3 days left; Into Indie Games says 14 days; ShowGamer says use the chamber "during the evening or night of the last day"; a forum poster failed on the day before sunrise and says cryosleep was needed 2 days before. Handling: start cryosleep at least 2 days before sunrise, unverified. Where: `mechanics.md`, `sections/last_variable.md`.
   _source: p3 research 2026-12-15 [30][31][63][72][59] · capture: web_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:last-variable · missable: yes_ [Contradicted across sources -- see notes]
 - **C-P3-2 Number of cycles.** About five or six (ShowGamer) versus Cycle 8 and counting (a forum poster). Both come from players. Where: `mechanics.md`.
   _source: p3 research 2026-12-15 [59][72] · capture: web_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:last-variable_ [Contradicted across sources -- see notes]
 - **C-P3-3 Terraformer costs.** Tier II Metal 50 (wiki) versus 60 (ShowGamer); Tier III Megafluid 75 (wiki, ShowGamer) versus 90 (one low-reliability site). Where: `items/last_variable.md`.
   _source: p3 research 2026-12-15 [15][59][74] · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: dlc:last-variable_ [Contradicted across sources -- see notes]
-- **C-P3-4 Quantum Computer unlock.** Ask JanBot to remove the lock (ShowGamer) versus JanBot cannot, reprogram it yourself (Into Indie Games) versus the wiki task text "figure out how to unlock the QC". Where: `nav/architecture.md` (LV-7).
-  _source: p3 research 2026-12-15 [32][59][63] · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:last-variable_ [Contradicted across sources -- see notes]
-- **C-P3-5 Field Lab Alters recreated.** The wiki says another version can be created at once; ShowGamer says only if he dies; GameRant says the assigned Alter "is not supposed to return". Where: `items/abilities.md`.
-  _source: p3 research 2026-12-15 [13][29][67][61] · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: dlc:last-variable · achievement: Wait, you can do that? · achievement-hidden: yes · trigger_type: discovery_ [Contradicted across sources -- see notes]
 - **C-P3-6 Achievement count and names.** The wiki's intro says 6 expansion achievements but its table lists 7 (Steam: 63 minus 56 base entries = 7, which the guide uses); the wiki task page says "Great Gardener" where its list says Space Gardener; "Wait, you can do that?" is worded as "the same Alter a second time" (wiki) versus "re-creating a deceased Alter" (one low-reliability site). Where: `achievements.md`.
   _source: p3 research 2026-12-15 [29][36][74] · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: dlc:last-variable · achievement: Space Gardener · achievement-hidden: no · trigger_type: progression_ [Contradicted across sources -- see notes]
 - **C-P3-7 Megafluid chain.** 2 Mixers (wiki) versus 3 Mixers and two Splitters (ShowGamer); unlock by falsifying the Quantum Biofield hypothesis (wiki) versus a conversation after the second Field Lab's cycle (ShowGamer). Where: `items/last_variable.md`.
@@ -184,7 +172,7 @@ Each is also written at its claim in the corpus with `[Contradicted across sourc
   _source: p3 research 2026-12-15 [59][61] · capture: derived · confidence: low · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: dlc:last-variable_ [Single source -- verify · class:editorial-en]
 
 ### Research gaps (after P3)
-- Soil types and the rules for building in the underground base; its construction capacity.
+- Soil types and the rules for building in the underground base, and its construction capacity (known: two expansions, researched in the Research Lab: tier 2 costs 50 Phased Rapidium, tier 3 costs 50 Phased Rapidium and 50 Proxylium; life support shuts down once 5 modules have failed; https://the-alters.fandom.com/wiki/Underground_Base, read 2026-12-24).
 - Crew readiness numbers: what drains it, what restores it.
 - Cycle lengths after cycle 1; the exact first-sunrise deadline.
 - What happens to the other Alters if a specialist is not created; per-specialist lessons (none found).

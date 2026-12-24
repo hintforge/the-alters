@@ -1,7 +1,7 @@
 # The Alters -- Endings
 
 **status:** research-integrated
-**last_reconciled:** 2026-12-15
+**last_reconciled:** 2026-12-24
 **research_run:** P1 and P2 (2026-12-09); P3 (2026-12-15) for the expansion
 
 Every line in this file is a spoiler. The choices and points of no return are in `../paths/index.md`. Reference numbers `[n]` are source numbers from the P1 research run; the numbered list is not part of this guide.
@@ -92,7 +92,7 @@ _source: p3 research 2026-12-15 [63][24] · capture: web_fetch · confidence: lo
 
 ## Other disagreements
 
-- Sentence length after gas without Lucas: VGTimes says 10 to 15 years; the wiki says 12 to 18 months with the RAT.
+- Sentence length after the gas: with Lucas's help (the RAT) 12 to 18 months (wiki). Without it the wiki only says "quite a bit of time in jail"; VGTimes puts it at 10 to 15 years. These are two different endings, not a contradiction.
 - Whether Rapidium reaches the corporation on every Implants ending: Gamepressure says yes; Sportskeeda says it is diverted if Lucas helps.
 _source: p1 research 2026-12-09 [79][67][1][2] · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Contradicted across sources -- see notes]
 

@@ -1,7 +1,7 @@
 # The Alters -- Support items (personal items, gifts, movies, chips)
 
 **status:** research-integrated
-**last_reconciled:** 2026-12-15
+**last_reconciled:** 2026-12-24
 **research_run:** P1 and P2 (2026-12-09)
 
 Personal items are collectibles found on the planet; each "fits" one Alter and can be given in conversation. A gift always gets a positive reaction and there is no wrong gift. The achievement "Not Just An Object" needs at least one item given to every Alter. Everything on an act's map is lost at that act's Journey, so collect before leaving. Reference numbers `[n]` are source numbers from the P1 research run; the numbered list is not part of this guide.
@@ -32,8 +32,8 @@ _source: p1 research 2026-12-09 [81][82][83] · capture: web_fetch · confidence
 
 ## Where sources disagree
 
-Soccer Ball: the Miner's gift on the wiki and guides4gamers, but "a football for the Worker" on IntoIndieGames. Skipping Rope: Prologue (IntoIndieGames) versus Act 3 (Polish guide). Lava Lamp and Multitool belong to the Technician in every source. Both values are kept.
-_source: p1 research 2026-12-09 [65][91][99][83] · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: progression · entity: jan_miner,jan_worker,jan_technician · entity-status: party,party,party_ [Contradicted across sources -- see notes]
+Soccer Ball: the Miner's gift (the wiki and guides4gamers; IntoIndieGames, which names the Worker, is the odd one out). Skipping Rope: the Refiner's gift on the wiki, found in the Prologue (IntoIndieGames' Day 2 walk passes the capsule that holds it; one Polish guide says Act 3). Lava Lamp and Multitool belong to the Technician in every source.
+_source: p1 research 2026-12-09 [65][91][99][83] ; https://the-alters.fandom.com/wiki/Collectibles (read 2026-12-24) · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: progression · entity: jan_miner,jan_worker,jan_technician · entity-status: party,party,party_ [Confirmed: 2 sources, 1 languages]
 
 ## Key story items
 

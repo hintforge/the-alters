@@ -1,7 +1,7 @@
 # The Alters -- Abilities (Alter roles, creation rules, work bonuses)
 
 **status:** research-integrated
-**last_reconciled:** 2026-12-15
+**last_reconciled:** 2026-12-24
 **research_run:** P1 (2026-12-09); P3 (2026-12-15) for the expansion section
 
 Each Alter is also Jan: "Jan" plus a role. The original Jan Dolski is the only one who goes outside. Personal storylines, lessons and fates are in `paths/alter_storylines.md` (spoiler-gated); this file holds how each Alter is made and what it does at the base. Reference numbers `[n]` are source numbers from the P1 research run; the numbered list is not part of this guide.
@@ -112,8 +112,8 @@ _source: p3 research 2026-12-15 [55][59][61] · capture: web_fetch · confidence
 Specialists do not change the base-game slot cap: each Field Lab assignment raises the Quantum Chip (Qubit) level, opens the next tier of Laboratory research and adds one Alter slot; no new slot can be opened before the fourth cycle (GameRant). Qubit Level IV is referenced by the Attachment Issues task.
 _source: p3 research 2026-12-15 [13][61][67][52] · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: dlc:last-variable_ [Single source -- verify · class:editorial-en]
 
-Duplicates are allowed: the secret achievement for creating the same Alter a second time is the evidence. After an Alter is sent to a Field Lab, the wiki says another version of that branch can be created immediately; GameRant says the assigned Alter "is not supposed to return" and the Quantum Computer shows two empty slots; ShowGamer's Field Lab guide says he can be recreated only if he dies.
-_source: p3 research 2026-12-15 [13][29][67][61] · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: dlc:last-variable · achievement: Wait, you can do that? · achievement-hidden: yes · trigger_type: discovery_ [Contradicted across sources -- see notes]
+Duplicates are allowed. An Alter sent to a Field Lab does not come back, but another version of the same branch can be created as soon as he is assigned there; you do not have to wait for his death. He lives through three cycles, with something new to say in each; in the fourth he leaves a note.
+_source: p3 research 2026-12-15 [13][29][67][61] ; https://the-alters.fandom.com/wiki/Field_Lab (read 2026-12-24) · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: dlc:last-variable · achievement: Wait, you can do that? · achievement-hidden: yes · trigger_type: discovery_ [Confirmed: 2 sources, 1 languages]
 
 Specialists' personality choices: dialogue choices with JanBot "do not affect the story". Alter dialogue can lower relationships, but "damaged relationships can be repaired by watching a movie together, letting the Alter rest, or more supportive replies". Creation has no personality-choice step in any source read, and no source describes a lesson per specialist (compare the base Alters above).
 _source: p3 research 2026-12-15 [59] · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:last-variable_ [Single source -- verify · class:editorial-en]

@@ -1,7 +1,7 @@
 # The Alters -- Upgrades (base modules, base expansion, Qubit Level)
 
 **status:** research-integrated
-**last_reconciled:** 2026-12-15
+**last_reconciled:** 2026-12-24
 **research_run:** P1 and P2 (2026-12-09)
 
 Reference numbers `[n]` in the `_source:` lines are source numbers from the P1 research run; the numbered list is not part of this guide. Module costs: the Fandom wiki Modules table `[32]` is the base; Gamepressure pages cross-check some rows. The paid expansion's modules are in `last_variable.md`.
@@ -64,7 +64,7 @@ _source: p1 research 2026-12-09 [32][3][19][49]; p2 research 2026-12-09 [20][22]
 
 | Module | Fandom wiki value | Other value | tier |
 |---|---|---|---|
-| Gym (Wellbeing, 6x1, mass 20) | 40 Metals, 60 Minerals | another guide says 70 Metals and 70 Minerals [24] | progression |
+| Gym (Wellbeing, 6x1, mass 20) | 40 Metals, 60 Minerals | the upgraded Gym costs 70 Metals and 70 Minerals [24] (the wiki's Gym page gives both, read 2026-12-24) | progression |
 | Recycler (Wellbeing, 2x1, mass 2) | 30 Minerals; 5 Organics per person per day; research [32] | Gamepressure says the limit "depends on number of Alters" and gives 30 Minerals [30] | progression |
 
 _source: p1 research 2026-12-09 [24][30][32] · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Contradicted across sources -- see notes]

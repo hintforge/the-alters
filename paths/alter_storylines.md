@@ -1,7 +1,7 @@
 # The Alters -- Alter storylines, lessons and fates
 
 **status:** research-integrated
-**last_reconciled:** 2026-12-15
+**last_reconciled:** 2026-12-24
 **research_run:** P1 (2026-12-09)
 
 Every entry here is a spoiler. Personal storylines, the lesson each Alter teaches, and what happens to each Alter after the Act 2 choice (see `act2_fork.md`). How an Alter is created and what it does at the base is in `items/abilities.md`. Reference numbers `[n]` are source numbers from the P1 research run; the numbered list is not part of this guide.
@@ -159,8 +159,8 @@ _source: p1 research 2026-12-09 [4][43][3] · capture: web_fetch · confidence: 
 
 ## After the Act 2 choice (sources disagree)
 
-With Implants: Technician, Worker, Miner and Shrink leave (Gamepressure); one search-result guide listed only Technician, Miner and Shrink. With Tabula Rasa: Technician, Refiner, Doctor and Botanist leave. The Scientist and Guard stay in both. The Technician's wiki page says he rebels "regardless"; Sportskeeda says that without Lena's implants certain Alters "like the Technician will never return". Both sets of values are kept.
-_source: p1 research 2026-12-09 [4][34][2] · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · entity: jan_technician,jan_worker,jan_miner,jan_shrink,jan_refiner,jan_doctor,jan_botanist · entity-status: party,party,party,party,party,party,party_ [Contradicted across sources -- see notes]
+With Implants the Technician, Worker, Miner and Shrink leave; with Tabula Rasa the Technician, Refiner, Doctor and Botanist. The Scientist and the Guard stay either way. After Implants everyone can be won back in Act 3, the Technician too; after Tabula Rasa the Technician refuses for good and the others can be won back. With Implants the Worker does not want his: you can force it on him or let him be, and if you let him be he dies a few days later.
+_source: p1 research 2026-12-09 [4][34][2] ; https://the-alters.fandom.com/wiki/Decision_Time (read 2026-12-24) · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · entity: jan_technician,jan_worker,jan_miner,jan_shrink,jan_refiner,jan_doctor,jan_botanist · entity-status: party,party,party,party,party,party,party_ [Confirmed: 2 sources, 1 languages]
 
 ## Gifts and personal items (the Alter relationship mechanic)
 
