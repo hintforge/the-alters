@@ -23,7 +23,7 @@ _source: derived from `items/abilities.md` (Jan Technician) and `sections/prolog
 
 ## Quests
 
-Early task chain (Machinery, the Qubit Chip, the Social Room), lesson Assertiveness, the storyline "Her last wish" and his fate are in `paths/alter_storylines.md` (Jan Technician). Fate: Implants route, he returns only if the rebels are helped and persuaded, otherwise he dies in the next magnetic storm; Tabula Rasa route, he refuses to return and lives on the planet. Sources disagree on who else leaves.
+Early task chain (Machinery, the Qubit Chip, the Social Room), lesson Assertiveness, the storyline "Her last wish" and his fate are in `paths/alter_storylines.md` (Jan Technician). Fate: Implants route, he returns only if the rebels are helped and persuaded, otherwise he dies in the next magnetic storm; Tabula Rasa route, he refuses to return and lives on the planet. Who else leaves on each route: `paths/alter_storylines.md`, "After the Act 2 choice".
 _source: derived from `paths/alter_storylines.md` and `paths/index.md` (E10, E11) · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · entity: jan_technician · entity-status: party · missable: yes_
 
 ## Achievements
